@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinner Wheel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Spinner Wheel</h1>
+        <p>Enter your choices and spin the wheel to make a decision.</p>
+    </header>
+
+    <main>
+        <section class="wheel-section" aria-labelledby="wheel-heading">
+            <h2 id="wheel-heading">Your Wheel</h2>
+
+            <div class="wheel-container">
+                <div class="wheel-pointer" aria-hidden="true">▼</div>
+                <canvas id="spinner-wheel" width="500" height="500">
+                    Your browser does not support the canvas element.
+                </canvas>
+            </div>
+
+            <button id="spin-button" type="button">Spin the Wheel</button>
+            <p id="result" aria-live="polite">Your result will appear here.</p>
+        </section>
+
+        <section class="options-section" aria-labelledby="options-heading">
+            <h2 id="options-heading">Wheel Options</h2>
+
+            <form id="options-form">
+                <label for="option-input">Add an option</label>
+                <div class="option-entry">
+                    <input
+                        id="option-input"
+                        name="option"
+                        type="text"
+                        placeholder="Enter an option"
+                        required
+                    >
+                    <button type="submit">Add</button>
+                </div>
+            </form>
+
+            <ul id="option-list" aria-label="Wheel options">
+                <li>Option 1 <button type="button" class="remove-option">Remove</button></li>
+                <li>Option 2 <button type="button" class="remove-option">Remove</button></li>
+                <li>Option 3 <button type="button" class="remove-option">Remove</button></li>
+            </ul>
+
+            <button id="clear-button" type="button">Clear Options</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Spinner Wheel</p>
+    </footer>
+</body>
+</html>

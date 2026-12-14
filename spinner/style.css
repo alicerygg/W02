@@ -1,0 +1,194 @@
+
+/* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f5fa;
+    color: #0B2D57;
+}
+
+/* Header */
+header {
+    background-color: #0B2D57;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Main layout */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+/* Sections */
+.wheel-section,
+.options-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.wheel-section {
+    width: 550px;
+}
+
+.options-section {
+    width: 350px;
+}
+
+h2 {
+    color: #0B2D57;
+}
+
+/* Wheel */
+.wheel-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.wheel-pointer {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #FEAD21;
+    font-size: 35px;
+    z-index: 1;
+}
+
+/* Buttons */
+button {
+    background-color: #386DA8;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #0B2D57;
+}
+
+button:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+}
+
+#spin-button {
+    background-color: #FEAD21;
+    color: #0B2D57;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 14px 30px;
+}
+
+#spin-button:hover {
+    background-color: #e99a10;
+}
+
+/* Result */
+#result {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #0B2D57;
+}
+
+/* Input */
+.option-entry {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 2px solid #D8E7F7;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Options list */
+#option-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#option-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #D8E7F7;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+#option-list button {
+    background-color: #0B2D57;
+    padding: 6px 10px;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+#clear-button {
+    background-color: #b94343;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #0B2D57;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    main {
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .wheel-section,
+    .options-section {
+        width: 100%;
+    }
+}
